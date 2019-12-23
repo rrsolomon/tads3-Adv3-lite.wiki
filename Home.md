@@ -7,7 +7,13 @@ Well, to put it simply, the manual, though extremely well-detailed and polished,
 
 
 # Table of Contents
-Chapter 1 - Introduction
+## Chapter 1 - Introduction
+In progress
 
-Chapter 2 - Map Maping
-Section 1 - Rooms
+## Chapter 2 - Map Mapping - Rooms
+### Section 1 - Rooms
+
+This section will teach you how to create rooms for your game!
+
+### Section 2 - Coding Excursus 1: Defining Objects
+This section will go more in-depth on how to define an object and more information about the Room Template.
