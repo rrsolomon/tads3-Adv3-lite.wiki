@@ -1,6 +1,6 @@
-### Chapter 1 - The Basics
+### Ch. 1 - The Basics
 
-### Chapter 2 - Mapping Making - Rooms
+### Ch. 2 - Mapping Making - Rooms
 
 [Section 2.1 - Rooms](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch.-2-Map-Making-Rooms-Section-1.-Your-Very-First-Room)
 
