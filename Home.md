@@ -1,4 +1,4 @@
-# Welcome to the tads3lite wiki! 
+# Welcome to the TADS 3 Adv 3 Lite Library wiki! 
 This repository contains the organized, condensed texts of the Learning TADS3 with AV3 Lite libraries.
 
 
@@ -7,13 +7,10 @@ Well, to put it simply, the manual, though extremely well-detailed and polished,
 
 
 # Table of Contents
-## Chapter 1 - Introduction
-In progress
+## Chapter 1 - The Basics
+[The Basics](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Chapter-1-The-Basics) - Setting up the TADS 3 for these simple tutorials.
 
 ## Chapter 2 - Map Mapping - Rooms
-### Section 1 - Rooms
+[Section 1 - Rooms](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch.-2-Map-Making-Rooms-Section-1.-Your-Very-First-Room) - This section will teach you how to create rooms for your game!
 
-This section will teach you how to create rooms for your game!
-
-### Section 2 - Coding Excursus 1: Defining Objects
-This section will go more in-depth on how to define an object and more information about the Room Template.
+[Section 2 - Coding Excursus 1: Defining Objects](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch-2.-Map-Making-Rooms-Section-2.-Coding-Excursus-1:-Defining-Objects) - This section will go more in-depth on how to define an object and more information about the Room Template.
