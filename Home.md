@@ -3,7 +3,7 @@ This repository contains the organized, condensed texts of the Learning TADS3 wi
 
 
 # Why Am I Doing This?
-Well, to put it simply, the manual, though extremely well-detailed and polished, was too indepth, and explained in 20 some pages what could be explained in about 5.
+Well, to put it simply, the manual, though extremely well-detailed and polished, was too indepth, and explained in 20 some pages what could be explained in about 5, so because I believe in "working smarter" and "not harder", I've taken the liberty of condensing some of the manual for faster learning of TADS 3. However, I am planning on making my own engine in C# as opposed to C++, like this IDE was design in the future. For now, we deal with this awesome indepth text based adventure IDE!
 
 
 # Table of Contents
