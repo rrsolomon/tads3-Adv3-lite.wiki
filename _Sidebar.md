@@ -6,3 +6,6 @@
 [Section 2.1 - Rooms](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch.-2-Map-Making-Rooms-Section-1.-Your-Very-First-Room)
 
 [Section 2.2 - Coding Excursus 1: Defining Objects](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch-2.-Map-Making-Rooms-Section-2.-Coding-Excursus-1:-Defining-Objects)
+
+[Section 2.3 - Rooms and Regions](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch-2.-Make-Making-Rooms-Section-3-Rooms-and-Regions)
+
