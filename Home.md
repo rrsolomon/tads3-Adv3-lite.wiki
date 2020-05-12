@@ -16,3 +16,5 @@ Well, to put it simply, the manual, though extremely well-detailed and polished,
 [Section 2 - Coding Excursus 1: Defining Objects](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch-2.-Map-Making-Rooms-Section-2.-Coding-Excursus-1:-Defining-Objects) - This section will go more in-depth on how to define an object and more information about the Room Template.
 
 [Section 3 - Rooms and Regions](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch-2.-Make-Making-Rooms-Section-3-Rooms-and-Regions) - This section goes into detail about Rooms and Regions and why you should use them. You are taught how to create a Dark Room class that inherits from the Room class.  We discuss the "cannotGoThatWayMsg" Property, and a few excersise is given to the reader for better practice of developing more complex maps.
+
+[Section 4 - Coding Excursus 2 – Inheritance](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch-2.-Make-Making-Rooms-Section-4-Coding-Excursus-2-%E2%80%93-Inheritance) - In this section we will take a look a little further on inheritence and how it will work to our advantage when coding for our game.
