@@ -8,9 +8,11 @@ Well, to put it simply, the manual, though extremely well-detailed and polished,
 
 # Table of Contents
 ## Chapter 1 - The Basics
-[The Basics](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Chapter-1-The-Basics) - Setting up the TADS 3 for these simple tutorials.
+[Section 1 - The Basics](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Chapter-1-The-Basics) - Setting up the TADS 3 for these simple tutorials.
 
 ## Chapter 2 - Map Mapping - Rooms
 [Section 1 - Rooms](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch.-2-Map-Making-Rooms-Section-1.-Your-Very-First-Room) - This section will teach you how to create rooms for your game!
 
 [Section 2 - Coding Excursus 1: Defining Objects](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch-2.-Map-Making-Rooms-Section-2.-Coding-Excursus-1:-Defining-Objects) - This section will go more in-depth on how to define an object and more information about the Room Template.
+
+[Section 3 - Rooms and Regions](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Ch-2.-Make-Making-Rooms-Section-3-Rooms-and-Regions) - This section goes into detail about Rooms and Regions and why you should use them. You are taught how to create a Dark Room class that inherits from the Room class.  We discuss the "cannotGoThatWayMsg" Property, and a few excersise is given to the reader for better practice of developing more complex maps.
