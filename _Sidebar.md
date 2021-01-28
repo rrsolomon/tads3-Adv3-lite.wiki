@@ -1,3 +1,5 @@
+### [Home](https://github.com/rrsolomon/tads3-Adv3-lite/wiki)
+
 ### Ch. 1 - The Basics
 [Section 1: The Basics](https://github.com/reneorionsalmon/tads3-Adv3-lite/wiki/Chapter-1-The-Basics)
 
