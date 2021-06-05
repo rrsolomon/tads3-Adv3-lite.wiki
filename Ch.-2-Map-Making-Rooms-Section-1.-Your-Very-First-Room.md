@@ -2,15 +2,7 @@
 ## 2.1.1 Your Very first room!
 No game can take place without a room! Here's how to make a quick room
 
-`
-bedroom: Room
-
-    roomTitle = 'Bedroom'
-
-    desc = "Your bedroom lurks in one corner, the clothes in a pile from a restless night."
-;
-`
-
+![](https://github.com/reneorionsalmon/tads3lite/raw/master/pics/2.1.1%20-%20your%20very%20first%20room.PNG)
 
 In the code above, we define two properties to our object: 'roomTitle' (this sets the title for the object that we've just declared) and 'desc' (the description of the room). These are properties that we've assigned to this 'Room' object that we called 'bedroom'. The majority of TADS programming is based on defining objects and their properties.
 
