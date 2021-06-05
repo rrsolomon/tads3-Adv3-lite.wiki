@@ -2,12 +2,20 @@
 ## 2.1.1 Your Very first room!
 No game can take place without a room! Here's how to make a quick room
 
-![pic](https://github.com/reneorionsalmon/tads3lite/blob/master/pics/2.1.1%20-%20your%20very%20first%20room.PNG "Your Very First Room")
+`
+bedroom: Room
 
-In the code above, we define two properties to our object: 'roomTitle' (this sets the title for the object that we've just declared) and 'desc' (the description of the room). These are properties that we'ved assigned to this 'Room' object that we called 'bedroom'. The majority of TADS programming is based off defining objects and their properties.
+    roomTitle = 'Bedroom'
+
+    desc = "Your bedroom lurks in one corner, the clothes in a pile from a restless night."
+;
+`
+
+
+In the code above, we define two properties to our object: 'roomTitle' (this sets the title for the object that we've just declared) and 'desc' (the description of the room). These are properties that we've assigned to this 'Room' object that we called 'bedroom'. The majority of TADS programming is based on defining objects and their properties.
 
 ## 2.1.2 Room Template
-The above mentioned properties are so common that we can use a template. Symbols for shorthand coding are '+' or '@' or '->' to tidenfity parts of the template. The Room template is very straightforth. Here's an example of what our 'bedroom' object will look like formated to this 
+The above-mentioned properties are so common that we can use a template. Symbols for shorthand coding are '+' or '@' or '->' to identify parts of the template. The Room template is very straightforward. Here's an example of what our 'bedroom' object will look like formated to this 
 
 ![pick](https://github.com/reneorionsalmon/tads3lite/blob/master/pics/2.1.2%20-%20room%20template.PNG "Room Template")
 
@@ -44,7 +52,7 @@ Now that we know mentioned that there is a direction coming out of the bedroom a
 ![pic](https://github.com/reneorionsalmon/tads3lite/blob/master/pics/2.1.3%20-%20your%20very%20second%20room%202.PNG "Updated Code")
 
 ## 2.1.4 Excercise 1
-Try to recreate your home or workplace for practice on developing your maps! If you're feeling adventerous, you can totally make something that's totally original and creative!
+Try to recreate your home or workplace for practice on developing your maps! If you're feeling adventurous, you can totally make something that's totally original and creative!
 
 ## 2.1.5 – Source Code
 This is what your source code in your TADS3 file should look like as of right now.
